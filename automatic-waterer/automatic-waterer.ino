@@ -1,16 +1,17 @@
 #include <WiFi.h>
 #include <HTTPClient.h>
+#include "config.h"
 
 // ==========================================
 //  ユーザー設定エリア (ここを書き換えてください)
 // ==========================================
 
 // 1. Wi-Fiの設定
-const char* ssid     = "ここにWi-FiのSSIDを入力";
-const char* password = "ここにWi-Fiのパスワードを入力";
+const char* ssid     = WIFI_SSID;      
+const char* password = WIFI_PASSWORD;  
 
 // 2. Discord Webhook URL (https://discord.com/api/webhooks/...)
-const char* discord_webhook_url = "ここに取得したWebhook_URLを貼り付け";
+const char* discord_webhook_url = DISCORD_WEBHOOK_URL;
 
 // 3. ピン配置の設定 (回路図に準拠)
 const int PIN_SOIL_SENSOR  = 35; // 土壌湿度センサー (ADC1)
